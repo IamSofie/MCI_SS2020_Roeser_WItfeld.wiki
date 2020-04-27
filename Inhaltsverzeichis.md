@@ -4,4 +4,5 @@ Welcome to the MCI_SS2020_Roeser_WItfeld wiki!
 ## 22.04. Gemeinschaftsgärten im urbanen Raum
 ###  Recherche
 ###  Domänenanalyse
-###  stakeholder
+###  Stakeholder
+## Gruppenbildung, Design Konzept
