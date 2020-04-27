@@ -1,0 +1,2 @@
+* Soll man, nachdem Probleme identifiziert wurden, sich für eines entscheiden oder erst nach fortlaufender Recherche und Bearbeitung Zusammenschlüsse finden?
+* Soll das Domänenanalyse iterativ sein? - bzw. Das Domänenmodell, welches wir machen wollen.
