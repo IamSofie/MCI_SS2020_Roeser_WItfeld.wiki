@@ -11,4 +11,4 @@ Welcome to the MCI_SS2020_Roeser_WItfeld wiki!
 
 ###  Domänenanalyse
 ###  Stakeholder
-## Gruppenbildung, Design Konzept
+## 29.04. Gruppenbildung, Design Konzept
